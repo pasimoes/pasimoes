@@ -15,13 +15,13 @@ Here are some ideas to get you started:
 # Hi, I'm Paulo Alberto Simões <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="30px">
 
 - :computer: I'm an ex-Cloud Engineer at [Oracle](https://www.oracle.com/);
-- :coffee: JUG leader at [SouJava](https://github.com/soujava) (The Java Users Society), one of the world's largest Java User Groups Community;
-- :sunglasses: I'm always looking for helping developers with the best programming practices;
-- 🌱 I'm always learning to improve my skills and to be the better person that I can be!
+- :coffee: JUG leader at [SouJava](https://github.com/soujava) (The Java Users Society), one of the world's largest Java User Groups communities;
+- :sunglasses: I'm always looking to help developers with the best programming practices;
+- 🌱 I'm always learning to improve my skills and to be the best person that I can be!
 - :punch: I love and practice martial arts, especially Aikido and Ninjitsu! 
 - :earth_americas: I'm from Rio de Janeiro, RJ - Brazil
 
-As JUG leader at SouJava, I use to help SouJava JUG with initiatives like:
+As JUG leader at SouJava, I used to help SouJava JUG with initiatives like:
 
 - [SouJava's Meetup](https://www.meetup.com/soujava/) Coordination;
 
@@ -29,7 +29,7 @@ As JUG leader at SouJava, I use to help SouJava JUG with initiatives like:
 
 Thank you for keeping up! :thumbsup:
 
-If you need anything, please, feel free to drop me a message on my social media ;)
+If you need anything, please feel free to drop me a message on my social media ;)
 
 ## Social Media
 <div style="margin: 10px 10px 10px 10px">
@@ -37,7 +37,7 @@ If you need anything, please, feel free to drop me a message on my social media 
 [![Twitter URL](https://img.shields.io/twitter/url?color=%231DA1F2&label=follow&logo=twitter&logoColor=%231DA1F2&style=flat-square&url=https%3A%2F%2Ftwitter.com%2Fpasimoes)](https://twitter.com/pasimoes)
 [![Instagram URL](https://img.shields.io/twitter/url?color=%23fb3958&label=follow&logo=instagram&logoColor=%23fb3958&style=flat-square&url=https%3A%2F%2Fwww.instagram.com%2Fpasimoes)](https://www.instagram.com/pasimoes/)
 [![Linkedin URL](https://img.shields.io/twitter/url?color=%230072b1&label=connect&logo=linkedin&logoColor=%230072b1&style=flat-square&url=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fpasimoes%2F)](https://www.linkedin.com/in/pasimoes/)
-[![DEV URL](https://img.shields.io/twitter/url?color=lightgray&label=follow&logo=dev.to&logoColor=%0A0A0A&style=flat-square&url=https%3A%2F%2Fpasimoes.dev)](https://pasimoes.dev)
+[![DEV URL](https://img.shields.io/twitter/url?color=lightgray&label=follow&logo=dev.to&logoColor=%0A0A0A&style=flat-square&url=https%3A%2F%2Fpasimoes.dev)](https://airk.works/pasimoes)
     
 </div>
 
@@ -54,8 +54,8 @@ If you need anything, please, feel free to drop me a message on my social media 
       height="165"
       src="https://github-readme-stats.vercel.app/api?username=pasimoes&count_private=true&show_icons=true&custom_title=Github%20Status&hide=issues&hide_title=true&hide_border=true" />
 </a>
-<a href="#">
+<!-- a href="#">
     <img
       height="165"
       src="https://github-readme-streak-stats.herokuapp.com/?user=pasimoes&hide_border=true" />
-</a>
+</a -->
