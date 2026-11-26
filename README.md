@@ -43,16 +43,16 @@ If you need anything, please feel free to drop me a message on my social media ;
 
 ## Most Used Languages
 
-<a href="https://github.com/anuraghazra/github-readme-stats">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pasimoes&layout=compact&langs_count=20&hide_title=true&hide_border=true" />    
+<a href="https://github.com/stats-organization/github-stats-extended">
+<img src="https://github-stats-extended.vercel.app/api/top-langs?username=pasimoes&layout=compact&langs_count=6&theme=one_dark_pro" />
 </a> 
 
 
 ## Github Stats
-<a href="https://github.com/anuraghazra/github-readme-stats">
+<a href="https://github.com/stats-organization/github-stats-extended">
     <img
-      height="165"
-      src="https://github-readme-stats.vercel.app/api?username=pasimoes&count_private=true&show_icons=true&custom_title=Github%20Status&hide=issues&hide_title=true&hide_border=true" />
+      height="467"
+      src="https://github-stats-extended.vercel.app/api?username=pasimoes&rank_icon=github&custom_title=My%20GitHun%20Stats&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=nord" />
 </a>
 <!-- a href="#">
     <img
